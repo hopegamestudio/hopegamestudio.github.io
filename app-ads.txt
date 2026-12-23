@@ -4044,3 +4044,5 @@ pubnative.net, 1018531, RESELLER, d641df8625486a7b
 sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
 genieesspv.jp, s39, RESELLER
+
+google.com, pub-8207368655544891, DIRECT, f08c47fec0942fa0
